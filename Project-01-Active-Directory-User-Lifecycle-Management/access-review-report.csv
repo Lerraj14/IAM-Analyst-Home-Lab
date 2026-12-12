@@ -1,0 +1,6 @@
+"Name","Department","Enabled","SecurityGroups"
+"John Santos","Operations","True","GG_All_Employees, GG_Operations_Users"
+"Carlo Reyes","IT","True","GG_All_Employees, GG_IT_Support"
+"Maria Cruz","Human Resources","True","GG_All_Employees, GG_HR_Users"
+"Angela Garcia","Finance","True","GG_All_Employees, GG_Finance_Managers, GG_Finance_Users"
+"Mark Mendoza","Operations","False","No additional groups"

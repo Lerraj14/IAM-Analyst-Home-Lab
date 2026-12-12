@@ -1,0 +1,6 @@
+Name,Role,Department,Enabled,ExpectedGroups
+John Santos,Operations Analyst,Operations,True,"GG_All_Employees, GG_Operations_Users"
+Maria Cruz,HR Specialist,Human Resources,True,"GG_All_Employees, GG_HR_Users"
+Angela Garcia,Finance Manager,Finance,True,"GG_All_Employees, GG_Finance_Managers, GG_Finance_Users"
+Carlo Reyes,IT Support,IT,True,"GG_All_Employees, GG_IT_Support"
+Mark Mendoza,Former Operations Analyst,Operations,False,No additional groups
